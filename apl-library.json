@@ -1,20 +1,20 @@
 {
-  "name": "sqlalchemy_vertica_python",
-  "package": "sqlalchemy-vertica-python",
-  "version": "1.0.0",
-  "title": "مكتبة sqlalchemy_vertica_python — مكتبة sqla_vertica_python للغة APL للغة APL",
-  "description": "مكتبة sqla_vertica_python للغة APL. كلمات عربية للغة APL تلف حزمة sqla_vertica_python.",
-  "entry": "sqlalchemy_vertica_python_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sqlalchemy-vertica-python"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sqlalchemy_vertica_python"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sqlalchemy_vertica_python"
+ "name": "sqlalchemy_vertica_python",
+ "package": "sqlalchemy-vertica-python",
+ "version": "1.0.0",
+ "title": "مكتبة sqlalchemy_vertica_python للغة APL",
+ "description": "مكتبة sqla_vertica_python للغة APL. كلمات عربية للغة APL تلف حزمة sqla_vertica_python.",
+ "entry": "sqlalchemy_vertica_python_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sqlalchemy-vertica-python"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sqlalchemy_vertica_python"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sqlalchemy_vertica_python"
 }
